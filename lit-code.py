@@ -2550,4 +2550,34 @@
 #         return 0
 #     return sum(nums) / len(nums)
 
+<<<<<<< HEAD
     
+=======
+
+
+
+
+
+
+#173. Take
+
+# def take(arr, n):
+#     if n <= 0:
+#         return []
+#     return arr[:n]
+
+
+
+#174. Hello
+
+# def hello(name=""):
+#     return f"Hello, {name.capitalize() or 'World'}!"
+
+
+
+
+#175. Fake Binary
+
+# def fake_bin(x):
+#     return "".join("0" if int(d) < 5 else "1" for d in x)
+>>>>>>> 163f906 (lit code - day 83)
