@@ -1,8 +1,3 @@
-
-
-
-
-
 #100 Days of Code - Python lit code
 # Day 1
 
